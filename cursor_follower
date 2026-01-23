@@ -72,18 +72,6 @@ if (!('ontouchstart' in window || navigator.maxTouchPoints > 0)) {
     }
   });
 
-  // Skryj kolečko, když myš opustí okno
-  document.addEventListener('mouseleave', () => {
-    cursor.style.opacity = 0;
-    isMouseActive = false;
-  });
-
-  // Zobraz kolečko, když se myš vrátí do okna
-  document.addEventListener('mouseenter', () => {
-    cursor.style.opacity = 1;
-    isMouseActive = true;
-  });
-
   // Animace kurzoru s lehkým zpožděním
   function animateCursor() {
     if (isMouseActive) {
